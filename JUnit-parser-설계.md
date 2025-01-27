@@ -85,4 +85,19 @@ filename : `TEST-me.practice.springjunit.JunitBasicTest.xml`
 </testsuite>
 ```
 
+## 2. JS file read
+```javascript
+const fs = require('fs');
+const files = fs.readdirSync(DIR_PATH); // return list of file and directories
+console.log(files)
+/*
+[
+  'TEST-me.practice.springjunit.JunitBasicTest$Describe_divide$Context_when_divide_by_zero.xml',
+  'TEST-me.practice.springjunit.JunitBasicTest.xml',
+  'TEST-me.practice.springjunit.SpringJunitApplicationTests.xml',
+  'test-dir'
+]
+*/
+```
+참고로 JUnit test 결과는 기본적으로 하위 dir 없이 모두 파일로 출력됨 
 
